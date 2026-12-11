@@ -1,0 +1,115 @@
+{
+  "source_video_sha256": "305dbfd748fea5868d0f9bc40973a143b5d86121272d1c3a9a133e17839ea9c1",
+  "width": 854,
+  "height": 480,
+  "images": [
+    {
+      "frame": 0,
+      "boxes_xyxy": [
+        [
+          199,
+          73,
+          281,
+          120
+        ],
+        [
+          359,
+          49,
+          470,
+          134
+        ],
+        [
+          449,
+          89,
+          572,
+          179
+        ],
+        [
+          718,
+          222,
+          854,
+          323
+        ]
+      ],
+      "coordinate_convention": "original image pixels, x2/y2 exclusive",
+      "reviewer": "user_confirmation_2026-12-11",
+      "label_sha256": "7c6d4ee54d96ac7cafc6ea59bd38abf7684cfa9b1ee11ee8026178e7139b9f52"
+    },
+    {
+      "frame": 20,
+      "boxes_xyxy": [
+        [
+          239,
+          110,
+          283,
+          145
+        ],
+        [
+          337,
+          71,
+          426,
+          133
+        ],
+        [
+          419,
+          80,
+          529,
+          159
+        ],
+        [
+          619,
+          190,
+          786,
+          309
+        ],
+        [
+          821,
+          249,
+          854,
+          316
+        ]
+      ],
+      "coordinate_convention": "original image pixels, x2/y2 exclusive",
+      "reviewer": "user_confirmation_2026-12-11",
+      "label_sha256": "d58a3353eea2f3a44d4d59fd676c11c0076ec699dffeff4d01e0c2a60d4ed33d"
+    },
+    {
+      "frame": 45,
+      "boxes_xyxy": [
+        [
+          262,
+          125,
+          276,
+          146
+        ],
+        [
+          314,
+          88,
+          400,
+          142
+        ],
+        [
+          394,
+          68,
+          491,
+          140
+        ],
+        [
+          557,
+          153,
+          704,
+          262
+        ],
+        [
+          716,
+          230,
+          854,
+          357
+        ]
+      ],
+      "coordinate_convention": "original image pixels, x2/y2 exclusive",
+      "reviewer": "user_confirmation_2026-12-11",
+      "label_sha256": "c40f9f13f005f3d42c039e41f5b3446e72488cc2c4926c92a4bd62a9e52cda56"
+    }
+  ]
+}

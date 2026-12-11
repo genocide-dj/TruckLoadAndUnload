@@ -1,1 +1,2 @@
 event_id,item_id,video,cargo,direction,status,exact_frame,evidence_start_frame,evidence_end_frame,source_observation_ids,reviewer,notes
+D1_LOAD001,dock1_carton_002,dock1.mp4,box,load,confirmed,,0,20,,user_confirmation_2026-12-11,"User confirmed box 2 moving up the inclined belt onto container-side rollers. Conservative interval 0-20; exact physical boundary-crossing time is unresolved. This is LOAD, not unload. Camera moves; no fixed counting line is certified. Image-local box numbers are not automatic track IDs. Entire clip has not been exhaustively reviewed."

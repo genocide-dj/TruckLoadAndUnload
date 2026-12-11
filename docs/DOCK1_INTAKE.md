@@ -49,10 +49,12 @@ and session review before claiming independent validation.
 .\.venv\Scripts\python.exe -B src\prepare_annotation_batch.py --video data\raw\dock1.mp4 --session-id dock1_source_01 --frames 0,45,91,137,181,183,229,275,321,323,367,413,459,500 --output data\annotation_batches\dock1_source_01_copy
 ```
 
-`data/ground_truth_dock1/events_review.csv` is intentionally header-only;
-`review_intervals.csv` marks all visible views pending. No unload total or
-accuracy has been established for this video. The seven confirmed unloads and
-six known misses in the previous report refer only to dock.mp4.
+At intake the event file was header-only. Subsequent review confirmed one
+LOAD, D1_LOAD001, and approved 14 box labels across frames 0, 20 and 45.
+Frame 20 was added, bringing the batch to 15 images. See DOCK1_FIRST_TRANSFER.md.
+Review intervals remain pending; no unload total or full-clip accuracy has
+been established. The seven confirmed unloads and six known misses in the
+previous report refer only to dock.mp4.
 
 Next: review direction and the first complete carton transfer in view A,
 annotate carton boxes in the selected frames, and calibrate the usable view

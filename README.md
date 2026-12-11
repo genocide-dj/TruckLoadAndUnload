@@ -23,6 +23,9 @@ own reviewed geometry. No trained model weights are included.
 The longer local `dock1.mp4` has also been inspected and 14 review frames
 prepared. See [new-video intake](docs/DOCK1_INTAKE.md). It needs its own
 annotations and geometry before counting; the old configuration does not apply.
+The [first transfer review](docs/DOCK1_FIRST_TRANSFER.md) identifies a **load**
+into the container and approves 14 box labels across three images. Direction
+must be established from movement, not assumed from the unloading project name.
 
 Ground truth currently contains seven user-confirmed unloads with uncertain
 timing. The template baseline matches one and misses six of these confirmed

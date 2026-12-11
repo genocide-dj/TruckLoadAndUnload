@@ -8,9 +8,26 @@
     "sha256": "c8a5ceb87580e3d28a849fab65d5d864dea2a4bec266a04cf77c9ac372a6e250",
     "session_id": "dock1_source_01",
     "split": "unassigned",
-    "status": "needs_review",
-    "training_ready": false,
-    "reason": "Blank label is unreviewed. Label every model-visible carton; do not treat as a negative."
+    "status": "reviewed",
+    "training_ready": true,
+    "reason": "User approved all visible carton rectangles for this image, including stationary and clipped instances. Split remains unassigned; source session is shared with the rest of dock1.",
+    "box_count": 4,
+    "reviewer": "user_confirmation_2026-12-11"
+  },
+  {
+    "image": "images/frame_000020.png",
+    "label": "labels/frame_000020.txt",
+    "frame": 20,
+    "source_video": "dock1.mp4",
+    "source_video_sha256": "305dbfd748fea5868d0f9bc40973a143b5d86121272d1c3a9a133e17839ea9c1",
+    "sha256": "ea2952cd407f0fca1922e0ae8bfabb105915aee2bae06580696ceb7c033e9702",
+    "session_id": "dock1_source_01",
+    "split": "unassigned",
+    "status": "reviewed",
+    "training_ready": true,
+    "reason": "User approved all visible carton rectangles for this image, including stationary and clipped instances. Split remains unassigned; source session is shared with the rest of dock1.",
+    "box_count": 5,
+    "reviewer": "user_confirmation_2026-12-11"
   },
   {
     "image": "images/frame_000045.png",
@@ -21,9 +38,11 @@
     "sha256": "22c31b2700c523d63eb68ac7f1d2bbf25f657d075179562723468d7c816bc532",
     "session_id": "dock1_source_01",
     "split": "unassigned",
-    "status": "needs_review",
-    "training_ready": false,
-    "reason": "Blank label is unreviewed. Label every model-visible carton; do not treat as a negative."
+    "status": "reviewed",
+    "training_ready": true,
+    "reason": "User approved all visible carton rectangles for this image, including stationary and clipped instances. Split remains unassigned; source session is shared with the rest of dock1.",
+    "box_count": 5,
+    "reviewer": "user_confirmation_2026-12-11"
   },
   {
     "image": "images/frame_000091.png",
