@@ -1,0 +1,6 @@
+{
+  "architecture": "yolo11_raw",
+  "input_size": 640,
+  "names": ["box"],
+  "confidence": 0.25
+}

@@ -1,0 +1,62 @@
+{
+  "video": "data/raw/dock.mp4",
+  "video_sha256": "c303bac167735ffe3e335d8dd32cd04f54ca81d58ae446b57f64de8b428420e8",
+  "frame_size": [
+    480,
+    854
+  ],
+  "geometry_status": "provisional_lower_center_gate_not_validated_physical_exit",
+  "active_intervals": [
+    [
+      0,
+      68
+    ]
+  ],
+  "detector": {
+    "roi": [
+      100,
+      275,
+      275,
+      475
+    ],
+    "corridor": [
+      [
+        115,
+        285
+      ],
+      [
+        158,
+        285
+      ],
+      [
+        255,
+        460
+      ],
+      [
+        170,
+        475
+      ]
+    ],
+    "min_area": 100,
+    "max_area": 6500
+  },
+  "tracker": {
+    "max_distance": 35,
+    "max_gap": 3,
+    "min_hits": 2
+  },
+  "counter": {
+    "a": [
+      127,
+      353
+    ],
+    "b": [
+      171,
+      337
+    ],
+    "unload_sign": 1,
+    "deadband": 3,
+    "confirmation": 2,
+    "max_gap": 3
+  }
+}
