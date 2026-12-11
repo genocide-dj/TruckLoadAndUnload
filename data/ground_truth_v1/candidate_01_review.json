@@ -1,0 +1,17 @@
+{
+  "candidate_event_id": "1c839919c273676d879553b6",
+  "run_key": "4532609073ae2bc38765730c",
+  "ground_truth_event_id": "EVT003",
+  "item_id": "box_rollers_003",
+  "video": "dock.mp4",
+  "verdict": "supported_unload_identity_and_direction",
+  "reviewer": "user_confirmation_2026-12-11",
+  "prediction_frame": 8,
+  "decision_frame": 9,
+  "exact_physical_exit_frame": null,
+  "evidence_start_frame": 0,
+  "evidence_end_frame": 18,
+  "timing_verdict": "within_conservative_evidence_interval_not_exact_exit_validation",
+  "whole_clip_evaluation": "not_ready_incomplete_ground_truth",
+  "tracking_issue": "Track 6 absent at frames 14 and 18 while the physical carton remains visible."
+}

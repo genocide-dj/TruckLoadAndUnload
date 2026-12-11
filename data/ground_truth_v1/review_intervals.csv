@@ -1,0 +1,3 @@
+video,start_frame,end_frame,status,notes
+dock.mp4,0,68,review_pending,Truck-exit review window; not yet exhaustively labeled. Check initial items and occlusion.
+dock.mp4,69,134,excluded_camera_view_changed,Old geometry invalid; truck-exit event total cannot be established from this view.

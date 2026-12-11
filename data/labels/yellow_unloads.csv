@@ -1,3 +1,8 @@
 video,yellow_frame,cargo,direction,outcome
 dock.mp4,4,box,unload,early_pickup
+dock.mp4,10,box,unload,reached_green
+dock.mp4,16,box,unload,reached_green
+dock.mp4,25,box,unload,reached_green
 dock.mp4,31,box,unload,early_pickup
+dock.mp4,49,box,unload,unclear
+dock.mp4,57,box,unload,unclear

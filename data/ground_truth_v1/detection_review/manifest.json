@@ -1,0 +1,38 @@
+[
+  {
+    "frame": 4,
+    "image": "images/dock_000004.jpg",
+    "label": "labels/dock_000004.txt",
+    "source_image": "data/practice/dock_000004_multi.jpg",
+    "source_label": "data/practice/dock_000004_multi.txt",
+    "sha256": "64fb7beda6830ad496ff950980100e095b17aea7fc847fb2adb71ea52bc8f661",
+    "box_count": 3,
+    "status": "needs_review",
+    "training_ready": false,
+    "reason": "Resolve background/held-carton scope and partial-occlusion boxes."
+  },
+  {
+    "frame": 10,
+    "image": "images/dock_000010.jpg",
+    "label": "labels/dock_000010.txt",
+    "source_image": "data/practice/dock_000010_multi.jpg",
+    "source_label": "data/practice/dock_000010_multi.txt",
+    "sha256": "ccdb2d28573f81bc1230668632a09978fc4be59c49da90b9cda9182e5b6dd14a",
+    "box_count": 2,
+    "status": "needs_review",
+    "training_ready": false,
+    "reason": "Resolve background/held-carton scope and partial-occlusion boxes."
+  },
+  {
+    "frame": 18,
+    "image": "images/dock_000018.jpg",
+    "label": "labels/dock_000018.txt",
+    "source_image": "data/practice/dock_000018.jpg",
+    "source_label": "data/practice/dock_000018.txt",
+    "sha256": "e55dc6a36a3d38e0eedd3530a6de717aab537790afc55c45e9e585db4db6867c",
+    "box_count": 1,
+    "status": "needs_review",
+    "training_ready": false,
+    "reason": "Define model-visible region and label every in-scope carton; upstream box missing at frame 18."
+  }
+]

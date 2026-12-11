@@ -1,0 +1,12 @@
+observation_id,video,source_file,source_line,reported_frame,reported_time_s,reference,cargo,reported_direction,reported_outcome,item_id,status,notes
+D001,dock.mp4,data/labels/dock_events.csv,2,7,0.233333,legacy_gate_unspecified,box,unload,,,needs_review,Legacy observation; do not count as a separate confirmed unload.
+D002,dock.mp4,data/labels/dock_events.csv,3,26,0.866667,legacy_gate_unspecified,box,unload,,box_rollers_003,linked_confirmed_event,"User confirmed identity linkage to EVT003 on 2026-12-11. This is an observation of the same physical carton, not another unload. Reported frame is not the exact physical exit time."
+D003,dock.mp4,data/labels/dock_events.csv,4,31,1.033333,legacy_gate_unspecified,box,unload,,,needs_review,Legacy observation; do not count as a separate confirmed unload.
+D004,dock.mp4,data/labels/dock_events.csv,5,46,1.533333,legacy_gate_unspecified,box,unload,,,needs_review,Legacy observation; do not count as a separate confirmed unload.
+Y001,dock.mp4,data/labels/yellow_unloads.csv,2,4,0.133333,yellow_reference,box,unload,early_pickup,box_early_pickup_002,uncertain,Linked to CAND002 for review: early pickup is visible but reported_frame=4 is not established as truck departure. Evidence review span 0-6; no reliable before-exit frame. Do not add to confirmed unload count.
+Y002,dock.mp4,data/labels/yellow_unloads.csv,3,10,0.333333,yellow_reference,box,unload,reached_green,box_rollers_003,linked_confirmed_event,"User confirmed identity linkage to EVT003 on 2026-12-11. This is an observation of the same physical carton, not another unload. Reported frame is not the exact physical exit time."
+Y003,dock.mp4,data/labels/yellow_unloads.csv,4,16,0.533333,yellow_reference,box,unload,reached_green,,needs_review,Legacy observation; do not count as a separate confirmed unload.
+Y004,dock.mp4,data/labels/yellow_unloads.csv,5,25,0.833333,yellow_reference,box,unload,reached_green,,needs_review,Legacy observation; do not count as a separate confirmed unload.
+Y005,dock.mp4,data/labels/yellow_unloads.csv,6,31,1.033333,yellow_reference,box,unload,early_pickup,,needs_review,Legacy observation; do not count as a separate confirmed unload.
+Y006,dock.mp4,data/labels/yellow_unloads.csv,7,49,1.633333,yellow_reference,box,unload,unclear,,needs_review,Legacy observation; do not count as a separate confirmed unload.
+Y007,dock.mp4,data/labels/yellow_unloads.csv,8,57,1.900000,yellow_reference,box,unload,unclear,,needs_review,Legacy observation; do not count as a separate confirmed unload.
