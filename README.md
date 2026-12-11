@@ -20,5 +20,7 @@ Use the original `data/raw/dock.mp4` and frame-18 practice image/label specified
 in the guide. Configuration is bound to the clip hash. A new camera needs its
 own reviewed geometry. No trained model weights are included.
 
-Ground truth currently contains one user-confirmed unload with uncertain
-timing. Full-clip accuracy remains unscored until exhaustive review is complete.
+Ground truth currently contains seven user-confirmed unloads with uncertain
+timing. The template baseline matches one and misses six of these confirmed
+movements. Full-clip accuracy remains unscored because boundary cases and
+exhaustive coverage are unresolved. See [review results](docs/REVIEW_RESULTS.md).

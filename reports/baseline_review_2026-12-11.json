@@ -1,0 +1,32 @@
+{
+  "status": "diagnostic_only",
+  "scope": "confirmed_positive_events_not_complete_clip",
+  "confirmed_events": 7,
+  "predicted_candidates": 1,
+  "temporally_matched_confirmed_events": 1,
+  "unmatched_confirmed_events": [
+    "EVT004",
+    "EVT005",
+    "EVT006",
+    "EVT007",
+    "EVT008",
+    "EVT009"
+  ],
+  "unmatched_predictions_unadjudicated": [],
+  "matches": [
+    {
+      "truth": "EVT003",
+      "prediction": "1c839919c273676d879553b6"
+    }
+  ],
+  "unconfirmed_rows_excluded": 2,
+  "tolerance_frames": 3,
+  "precision": null,
+  "recall": null,
+  "full_clip_count_error": null,
+  "warning": "Timing/direction matching does not establish identity. Broad evidence intervals can match the wrong item. Unmatched predictions are not automatically false positives; confirmed positives are not exhaustive ground truth.",
+  "input_sha256": {
+    "predictions": "40287073e178ff586f0d009ac95657e3cf2bef003d70c8ef72601e785b5abf4d",
+    "truth": "efd6d5d824d5950429367ba29f8f561249e04114df05636c763fab7eea46080a"
+  }
+}

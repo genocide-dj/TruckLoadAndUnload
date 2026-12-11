@@ -80,6 +80,11 @@ unprovided model runs on the target hardware. Train only after fixing the
 dataset and use complete independent sessions for validation and testing.
 
 ## Ground-truth and evaluation gates
+The latest reviewed baseline has seven confirmed unloads and six known misses;
+see docs/REVIEW_RESULTS.md. For incomplete coverage, src/diagnose_events.py
+reports recovery of confirmed positive events without assigning whole-clip
+precision or recall. It does not replace the complete-coverage evaluator.
+
 events_review.csv retains the existing context, uncertain and pending entries.
 The evaluator scores only intervals explicitly marked fully_annotated in
 review_intervals.csv. That status means an exhaustive human review, not merely

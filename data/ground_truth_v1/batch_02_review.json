@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "reviewer": "user",
+  "confirmation": "Confirm all six additional unload movements",
+  "confirmed_event_ids": [
+    "EVT004",
+    "EVT005",
+    "EVT006",
+    "EVT007",
+    "EVT008",
+    "EVT009"
+  ],
+  "exact_timing_confirmed": false,
+  "exhaustive_clip_coverage_confirmed": false,
+  "trace_generator": "src/build_remaining_review.py",
+  "original_candidate_run": "4532609073ae2bc38765730c"
+}
