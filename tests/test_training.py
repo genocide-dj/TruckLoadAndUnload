@@ -46,6 +46,12 @@ class TrainingExportTests(unittest.TestCase):
     def test_session_leakage_blocks_all_writes(self):
         self.run_case(lambda r: r[1].update(session_id='session0'), 'Session leakage')
 
+    def test_source_video_cannot_cross_splits_under_different_session_names(self):
+        def same_source(rows):
+            rows[0]['source_video_sha256']='a'*64
+            rows[1]['source_video_sha256']='a'*64
+        self.run_case(same_source, 'Source-video leakage')
+
     def test_missing_test_split_blocks_all_writes(self):
         self.run_case(lambda r: r[2].update(split='train'), 'held-out test')
 

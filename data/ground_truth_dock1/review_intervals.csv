@@ -1,0 +1,5 @@
+video,start_frame,end_frame,status,notes
+dock1.mp4,0,181,review_pending,View A: visible camera movement; geometry and event review required. Abrupt image changes at 4 and 78 need continuity review.
+dock1.mp4,182,321,review_pending,View B begins at a major edit; reset identities at boundary; independently review direction and geometry.
+dock1.mp4,322,504,review_pending,View C begins at a major edit; camera movement remains; do not carry tracks from view B.
+dock1.mp4,505,505,excluded_black_frame,Final sampled frame is black; not a negative carton example.

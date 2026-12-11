@@ -16,7 +16,7 @@ def prepare(folder, output):
     if report['status'] == 'blocked' or not report['images']:
         raise ValueError('Annotation audit blocked export: ' + '; '.join(report['issues'] or ['empty dataset']))
     manifest = json.loads((folder / 'manifest.json').read_text(encoding='utf-8'))
-    sessions, splits, pixels = {}, set(), set()
+    sessions, splits, pixels, source_splits = {}, set(), set(), {}
     import cv2
     for item in manifest:
         split, session = item.get('split'), item.get('session_id', '').strip()
@@ -27,6 +27,11 @@ def prepare(folder, output):
         if session in sessions and sessions[session] != split:
             raise ValueError('Session leakage: ' + session)
         sessions[session] = split
+        source_hash = item.get('source_video_sha256')
+        if source_hash:
+            if source_hash in source_splits and source_splits[source_hash] != split:
+                raise ValueError('Source-video leakage: frames from one video cross dataset splits')
+            source_splits[source_hash] = split
         splits.add(split)
         im = cv2.imread(str(folder / item['image']))
         digest = hashlib.sha256(str(im.shape).encode() + im.tobytes()).hexdigest()

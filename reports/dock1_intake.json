@@ -1,0 +1,76 @@
+{
+  "video": "dock1.mp4",
+  "sha256": "305dbfd748fea5868d0f9bc40973a143b5d86121272d1c3a9a133e17839ea9c1",
+  "width": 854,
+  "height": 480,
+  "fps": 25.0,
+  "reported_frames": 506,
+  "decoded_frames": 506,
+  "duration_s": 20.24,
+  "status": "decoded",
+  "sample_frames": [
+    0,
+    45,
+    91,
+    137,
+    183,
+    229,
+    275,
+    321,
+    367,
+    413,
+    459,
+    505
+  ],
+  "largest_frame_changes": [
+    {
+      "frame": 505,
+      "mean_absolute_change": 108.72016143798828
+    },
+    {
+      "frame": 322,
+      "mean_absolute_change": 75.07052612304688
+    },
+    {
+      "frame": 182,
+      "mean_absolute_change": 63.71006774902344
+    },
+    {
+      "frame": 4,
+      "mean_absolute_change": 43.3017578125
+    },
+    {
+      "frame": 78,
+      "mean_absolute_change": 42.5322265625
+    },
+    {
+      "frame": 340,
+      "mean_absolute_change": 30.74837303161621
+    },
+    {
+      "frame": 407,
+      "mean_absolute_change": 30.16265106201172
+    },
+    {
+      "frame": 500,
+      "mean_absolute_change": 25.68977928161621
+    },
+    {
+      "frame": 495,
+      "mean_absolute_change": 25.28775978088379
+    },
+    {
+      "frame": 406,
+      "mean_absolute_change": 22.46571159362793
+    },
+    {
+      "frame": 503,
+      "mean_absolute_change": 22.07074737548828
+    },
+    {
+      "frame": 336,
+      "mean_absolute_change": 21.82736587524414
+    }
+  ],
+  "warning": "Large image differences are review cues, not certified shot cuts. Duration uses nominal FPS. No event count, independent-session status or calibration is inferred."
+}

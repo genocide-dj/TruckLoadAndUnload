@@ -20,6 +20,10 @@ Use the original `data/raw/dock.mp4` and frame-18 practice image/label specified
 in the guide. Configuration is bound to the clip hash. A new camera needs its
 own reviewed geometry. No trained model weights are included.
 
+The longer local `dock1.mp4` has also been inspected and 14 review frames
+prepared. See [new-video intake](docs/DOCK1_INTAKE.md). It needs its own
+annotations and geometry before counting; the old configuration does not apply.
+
 Ground truth currently contains seven user-confirmed unloads with uncertain
 timing. The template baseline matches one and misses six of these confirmed
 movements. Full-clip accuracy remains unscored because boundary cases and
